@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #173E2A;
+  --color-primary-dark: #0C2336;
+  --color-primary-light: #285943;
+  --color-accent: #FF7300;
+  --color-accent-hover: #e56600;
+  --color-navy: #0C2336;
+  --color-surface: #f6f9fa;
+  --font-family-geist: var(--font-geist-sans), "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family-geist);
+  background: var(--color-surface);
+  color: var(--color-primary);
+}
